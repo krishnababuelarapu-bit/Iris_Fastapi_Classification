@@ -1,4 +1,4 @@
-# 🌸 Iris Flower Classification using Machine Learning & FastAPI
+#  Iris Flower Classification using Machine Learning & FastAPI
 
 ## 📌 Project Overview
 
